@@ -1,19 +1,30 @@
 {
   "schema": 1,
   "timezone": "Asia/Jerusalem",
-  "lastRun": "2026-11-30",
+  "lastRun": "2026-12-03",
   "rotation": ["web", "android", "flutter"],
   "current": {
-    "number": 1,
-    "name": "turs-maintenance-tracker",
-    "stack": "web",
-    "status": "built-verified-upload-pending",
-    "startedOn": "2026-11-30"
+    "number": 2,
+    "name": "order-loyalty-platform",
+    "stack": "web (Next.js + PostgreSQL), owner-supplied brief",
+    "status": "in-progress",
+    "startedOn": "2026-12-03",
+    "resume": "Read PLAN.md and PROGRESS.md in sami1507/order-loyalty-platform; continue with the first unfinished phase."
   },
   "nextStack": "android",
-  "nextStep": "Create the empty private repository sami1507/turs-maintenance-tracker, push main from the saved git bundle, read the first GitHub Actions run, then update this file and PROJECTS.md. Only after that start project 2 (Android).",
+  "nextStep": "Finish project 2 phase by phase (see its PROGRESS.md). Start project 3 (Android) only after project 2 is complete.",
   "blockers": [
-    "Cloud sessions can push to existing repositories but cannot create new ones. A new repository has to be created by the account owner (or through a signed-in browser) before each project can be uploaded."
+    "Cloud sessions can push to existing repositories but cannot create new ones or edit repository settings (description, topics). The owner creates each new repository; description and topics are suggested in the session report."
   ],
-  "completed": []
+  "completed": [
+    {
+      "number": 1,
+      "name": "turs-maintenance-tracker",
+      "stack": "web",
+      "repository": "https://github.com/sami1507/turs-maintenance-tracker",
+      "visibility": "public",
+      "completedOn": "2026-12-03",
+      "ci": "passed (run 47036232276)"
+    }
+  ]
 }
