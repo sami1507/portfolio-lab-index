@@ -15,7 +15,8 @@
     "startedOn": "2026-12-03",
     "resume": "Read PLAN.md (acceptance list) and PROGRESS.md in sami1507/order-loyalty-platform. Next: manager editing screens (menu, prices, option groups, coupons, weekly hours, staff), then notification centre / Web Push, payment simulator, rating. Ask the owner about: Supabase vs plain PostgreSQL, Thmanyah font files, product photos, SMS provider.",
     "lastSession": "2026-12-03",
-    "ci": "passed (run 47042596636, commit bdd77ce)"
+    "ci": "passed (run 47169320707, commit c5f942e). Earlier run 47168487956 failed on a test race (toast animation vs contrast check), fixed in c5f942e.",
+    "notes": "Brand font: Thmanyah Sans is licensed and never committed. The owner supplies the files per environment (fonts/licensed, git-ignored); without them the app and CI run on Readex Pro. See docs/FONTS.md in the project."
   },
   "nextStack": "android",
   "nextStep": "Continue project 2 with the first unfinished rows of its PLAN.md. Start project 3 (Android) only after project 2 is complete.",
