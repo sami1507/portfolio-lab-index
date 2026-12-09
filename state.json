@@ -13,9 +13,9 @@
     "stack": "web (Next.js + PostgreSQL), owner-supplied brief",
     "status": "in-progress",
     "startedOn": "2026-12-03",
-    "resume": "Rule since 7 Dec 2026: work in branches with pull requests; no direct push to main, no merging — the owner reviews and merges. Read PLAN.md and PROGRESS.md on the newest open branch of sami1507/order-loyalty-platform. Next: staff accounts and branding / identity screens (stack on the newest open branch if #1 and #2 are still open), then notification centre / Web Push, payment simulator, rating, menu QR. Still open with the owner: Supabase vs plain PostgreSQL, product photos (file storage), SMS provider, repository description and topics, the recurring Mon/Thu task.",
-    "lastSession": "2026-12-07",
-    "ci": "main: passed (run 47169320707, c5f942e). PR #1 feat/menu-management: passed (run 47859635537, 31e0b18). PR #2 feat/shop-settings: passed (run 47904625167, 1aa4a9a).",
+    "resume": "Rule since 7 Dec 2026: work in branches with pull requests; no direct push to main, no merging — the owner reviews and merges. Three stacked pull requests (#1 ← #2 ← #3) are open in sami1507/order-loyalty-platform; do not stack a fourth — ask the owner to review and merge first, then branch from main. Read PLAN.md and PROGRESS.md on feat/staff-accounts. Next after the merge: branding / identity screen, creating option groups, then notification centre / Web Push, payment simulator, rating, menu QR. Still open with the owner: Supabase vs plain PostgreSQL, product photos (file storage), SMS / e-mail provider, repository description and topics, the recurring Mon/Thu task.",
+    "lastSession": "2026-12-09",
+    "ci": "main: passed (run 47169320707, c5f942e). PR #1 feat/menu-management: passed (run 47859635537, 31e0b18). PR #2 feat/shop-settings: passed (run 47904625167, 1aa4a9a). PR #3 feat/staff-accounts: passed (run 48342802966, 6566da7).",
     "notes": "Brand font: Thmanyah Sans is licensed and never committed. The owner supplies the files per environment (fonts/licensed, git-ignored); without them the app and CI run on Readex Pro. See docs/FONTS.md in the project.",
     "openPullRequests": [
       {
@@ -30,6 +30,13 @@
         "base": "feat/menu-management",
         "title": "Shop settings: weekly hours, holidays and discount codes",
         "note": "stacked on #1 — merge #1 first"
+      },
+      {
+        "number": 3,
+        "branch": "feat/staff-accounts",
+        "base": "feat/shop-settings",
+        "title": "Staff accounts: create, switch off, reset — with temporary passwords",
+        "note": "stacked on #2 — merge order #1, #2, #3"
       }
     ]
   },
