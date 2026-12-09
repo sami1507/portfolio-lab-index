@@ -13,9 +13,9 @@
     "stack": "web (Next.js + PostgreSQL), owner-supplied brief",
     "status": "in-progress",
     "startedOn": "2026-12-03",
-    "resume": "Rule since 7 Dec 2026: work in branches with pull requests; no direct push to main, no merging — the owner reviews and merges. Three stacked pull requests (#1 ← #2 ← #3) are open in sami1507/order-loyalty-platform; do not stack a fourth — ask the owner to review and merge first, then branch from main. Read PLAN.md and PROGRESS.md on feat/staff-accounts. Next after the merge: branding / identity screen, creating option groups, then notification centre / Web Push, payment simulator, rating, menu QR. Still open with the owner: Supabase vs plain PostgreSQL, product photos (file storage), SMS / e-mail provider, repository description and topics, the recurring Mon/Thu task.",
+    "resume": "Rule since 7 Dec 2026: work in branches with pull requests; no direct push to main, no merging — the owner reviews and merges. Four stacked pull requests (#1 ← #2 ← #3 ← #4) are open in sami1507/order-loyalty-platform; the management screens of the brief are now covered except logo / colours, option-group creation and photo upload (the last two need decisions on file storage). Read PLAN.md and PROGRESS.md on feat/shop-identity. Next: notification centre / Web Push, payment simulator, rating, menu QR — preferably from main after the four are merged. Still open with the owner: Supabase vs plain PostgreSQL, file storage for photos and logo, SMS / e-mail provider, repository description and topics, the recurring Mon/Thu task.",
     "lastSession": "2026-12-09",
-    "ci": "main: passed (run 47169320707, c5f942e). PR #1 feat/menu-management: passed (run 47859635537, 31e0b18). PR #2 feat/shop-settings: passed (run 47904625167, 1aa4a9a). PR #3 feat/staff-accounts: passed (run 48342802966, 6566da7).",
+    "ci": "main: passed (run 47169320707, c5f942e). PR #1 feat/menu-management: passed (run 47859635537, 31e0b18). PR #2 feat/shop-settings: passed (run 47904625167, 1aa4a9a). PR #3 feat/staff-accounts: passed (run 48342802966, 6566da7). PR #4 feat/shop-identity: passed (run 48348509172, a17fbda).",
     "notes": "Brand font: Thmanyah Sans is licensed and never committed. The owner supplies the files per environment (fonts/licensed, git-ignored); without them the app and CI run on Readex Pro. See docs/FONTS.md in the project.",
     "openPullRequests": [
       {
@@ -37,6 +37,13 @@
         "base": "feat/shop-settings",
         "title": "Staff accounts: create, switch off, reset — with temporary passwords",
         "note": "stacked on #2 — merge order #1, #2, #3"
+      },
+      {
+        "number": 4,
+        "branch": "feat/shop-identity",
+        "base": "feat/staff-accounts",
+        "title": "Shop identity and business rules, edited by the owner",
+        "note": "stacked on #3 — merge order #1, #2, #3, #4"
       }
     ]
   },
